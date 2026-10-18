@@ -8,7 +8,7 @@
     };
     settings = {
       user = {
-        name = "cylenia";
+        name = "Cylenia";
         email = "me@cylenia.dev";
       };
     };

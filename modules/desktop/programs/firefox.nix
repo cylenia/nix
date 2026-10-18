@@ -49,7 +49,8 @@
       Cookies = {
         Allow = [
           "https://github.com"
-          "https://discord.com"
+          "https://fluxer.com"
+          "https://fluxer.app"
         ];
       };
     };
@@ -68,7 +69,7 @@
       settings."extensions.activeThemeID" = "{76aabc99-c1a8-4c1e-832b-d4f2941d5a7a}"; # catpuccin-mocha-mauve
       search = {
         force = true;
-        default = "ddg-no-ai";
+        default = "brave";
         engines = {
           bing.metaData.hidden = true;
           perplexity.metaData.hidden = true;
@@ -77,32 +78,18 @@
           ddg.metaData.hidden = true;
           wikipedia.metadata.hidden = true;
 
-          searxng = {
-            name = "SearXNG";
+          degoog = {
+            name = "Degoog";
             urls = [{ template = "https://search.cylenia.dev/search?q={searchTerms}"; }];
             iconMapObj."16" = "https://search.cylenia.dev/favicon.ico";
-            definedAliases = [ "@sng" ];
+            definedAliases = [ "@deg" ];
           };
 
-          ddg-no-ai = {
-            name = "DuckDuckGo No AI";
-            urls = [{ template = "https://noai.duckduckgo.com/search?q={searchTerms}"; }];
-            iconMapObj."16" = "https://duckduckgo.com/favicon.ico";
-            definedAliases = [ "@ddg" ];
-          };
-
-          my-nixos = {
-            name = "MyNixOS";
-            urls = [{ template = "https://mynixos.com/search?q={searchTerms}"; }];
-            iconMapObj."16" = "https://mynixos.com/favicon.ico";
-            definedAliases = [ "@mno" ];
-          };
-
-          nixos-wiki = {
-            name = "NixOS Wiki";
-            urls = [{ template = "https://wiki.nixos.org/w/index.php?search={searchTerms}"; }];
-            iconMapObj."16" = "https://nixos.org/favicon.ico";
-            definedAliases = [ "@nw" ];
+          brave = {
+            name = "Brave";
+            urls = [{ template = "https://search.brave.com/search?q={searchTerms}"; }];
+            iconMapObj."16" = "https://search.brave.com/favicon.ico";
+            definedAliases = [ "@brv" ];
           };
         };
       };

@@ -99,12 +99,11 @@
         Mod+F { toggle-window-floating; }
         Mod+W { toggle-column-tabbed-display; }
 
-        Mod+Insert { screenshot; }
-        Mod+Ctrl+Insert { screenshot-screen; }
-        Mod+Alt+Insert { screenshot-window; }
+        Mod+P { screenshot; }
+        Mod+Ctrl+P { screenshot-screen; }
+        Mod+Alt+P { screenshot-window; }
 
         Mod+Shift+E { quit; }
-        Mod+Shift+P { power-off-monitors; }
       }
     '';
   };

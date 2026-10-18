@@ -7,13 +7,10 @@
     ./fastfetch.nix
     ./firefox.nix
     ./steam.nix
-    ./mpd.nix
   ];
   
   environment.systemPackages = with pkgs; [
-    stoat-desktop
     gamescope
-    godot
     file
     netcat-openbsd
     android-tools
@@ -24,9 +21,6 @@
     pulsemixer
     bluetui
     sops
-    krita
-    inkscape
-    doggo
     libqalculate
     qbittorrent
     tealdeer

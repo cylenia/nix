@@ -9,32 +9,40 @@
   networking.hostName = "jane";
   hardware.bluetooth.enable = true;
 
-  boot.initrd.availableKernelModules = [ "xhci_pci" "nvme" "usb_storage" "usbhid" "sd_mod" "rtsx_pci_sdmmc" ];
+  boot.initrd.availableKernelModules = [ "xhci_pci" "thunderbolt" "nvme" "usb_storage" "sd_mod" ];
   boot.kernelModules = [ "kvm-intel" ];
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 
   fileSystems."/" = {
-    device = "/dev/disk/by-uuid/a6503560-6734-453c-82a7-3cb42b2cc478";
+    device = "/dev/disk/by-uuid/b28c877d-d6e7-4662-b622-9c2a0b1c7da6";
     fsType = "btrfs";
-    options = [ "subvol=@" ];
   };
 
   fileSystems."/home" = {
-    device = "/dev/disk/by-uuid/a6503560-6734-453c-82a7-3cb42b2cc478";
+    device = "/dev/disk/by-uuid/b28c877d-d6e7-4662-b622-9c2a0b1c7da6";
     fsType = "btrfs";
     neededForBoot = true;
-    options = [ "subvol=@home" ];
+    options = [ "subvol=home" ];
   };
-
+  
+  fileSystems."/nix" = {
+    device = "/dev/disk/by-uuid/b28c877d-d6e7-4662-b622-9c2a0b1c7da6";
+    fsType = "btrfs";
+    options = [ "subvol=nix" ];
+  };
+  
   fileSystems."/boot" = {
-    device = "/dev/disk/by-uuid/DDFB-2A14";
+    device = "/dev/disk/by-uuid/E671-27BA";
     fsType = "vfat";
     options = [ "fmask=0077" "dmask=0077" ];
   };
   
-  swapDevices = [{ device = "/dev/disk/by-uuid/69061212-53f2-4d70-836f-8dc5ba624ab1"; }];
+  swapDevices = [{ device = "/dev/disk/by-uuid/aae3e9ff-5a6b-4499-a6b7-56a59e2645e5"; }];
 
   # don't change this!
   system.stateVersion = "25.11";
   hm.home.stateVersion = "26.05";
 }
+
+
+

@@ -6,10 +6,10 @@
       description = "Cylenia";
       shell = pkgs.bash;
       extraGroups = [ "networkmanager" "wheel" ];
-      hashedPassword = "$y$j9T$gej56YvgGE.K/x4UOF/mZ1$W7EQoyuqICLE8uV1oIxM.cI180PXT9xERVXMzDdtAV0";
+      hashedPassword = "$y$j9T$l4HGvR9QSvDxphthIBG8B0$8npU6CHI9B5veLdsIxWBZ7h/jW2fUCTqjG6asfMbDt8";
     };
     users.root = {
-      hashedPassword = "$y$j9T$gej56YvgGE.K/x4UOF/mZ1$W7EQoyuqICLE8uV1oIxM.cI180PXT9xERVXMzDdtAV0";
+      hashedPassword = "$y$j9T$l4HGvR9QSvDxphthIBG8B0$8npU6CHI9B5veLdsIxWBZ7h/jW2fUCTqjG6asfMbDt8";
     };
   };
 }
