@@ -4,7 +4,6 @@
     activeConfig = null;
   };
 
-  services.upower.enable = true;
   hm.home.packages = [
     pkgs.libnotify
   ];
