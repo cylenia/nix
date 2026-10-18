@@ -5,15 +5,15 @@
     ./kitty.nix
     ./umbriel.nix
     ./fuzzel.nix
-    ./quickshell
+    ./noctalia.nix
   ];
 
   environment.systemPackages = [ pkgs.nerd-fonts.hack ];
 
   hm.home.pointerCursor = {
     gtk.enable = true;
-    package = pkgs.catppuccin-cursors.mochaMauve;
-    name = "catppuccin-mocha-mauve-cursors";
+    package = pkgs.bibata-cursors;
+    name = "Bibata-Modern-Classic";
     size = 24;
   };
 

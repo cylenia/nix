@@ -18,6 +18,7 @@
     xdg-user-dirs
     p7zip
     vesktop
+    fluxer-canary
     pulsemixer
     bluetui
     sops

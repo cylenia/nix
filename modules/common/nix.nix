@@ -1,6 +1,8 @@
-{ pkgs, ... }: {
+{ inputs, ... }: {
   nixpkgs.config.allowUnfree = true;
-  # nix.package = pkgs.lixPackageSets.stable.lix;
+  nixpkgs.overlays = [
+    inputs.fluxer.overlays.default
+  ];
 
   programs.nh = {
     enable = true;
