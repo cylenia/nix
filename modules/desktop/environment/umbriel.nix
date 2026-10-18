@@ -94,7 +94,6 @@
         };
 
         cursor = {
-          size = 24;
           hardware_cursor = true;
           follows_focus = false;
           hide_when_typing = false;
@@ -107,7 +106,7 @@
       keybinds = {
         "Mod+T" = "spawn:kitty";
         "Mod+S" = "spawn:noctalia msg screenshot-region";
-        "Mod+D" = "spawn:fuzzel"; # noctalia msg panel-toggle launcher
+        "Mod+D" = "spawn:noctalia msg panel-toggle launcher";
 
         "Mod+Q" = "window-close";
         "Mod+Left" = "window-focus-left";

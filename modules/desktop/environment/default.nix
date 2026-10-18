@@ -4,7 +4,6 @@
     ./greetd.nix
     ./kitty.nix
     ./umbriel.nix
-    ./fuzzel.nix
     ./noctalia.nix
   ];
 
