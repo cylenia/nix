@@ -2,31 +2,12 @@
   hm.programs.fastfetch = {
     enable = true;
     settings = {
-      logo = {
-        type = "none";
-      };
       display ={
         separator = " -> ";
-        color = {
-          separator = "#cba6f7";
-          keys = "#cba6f7";
-          output = "#cba6f7";
-        };
-        percent = {
-          color = {
-            green = "#cba6f7";
-            yellow = "#cba6f7";
-            red = "#cba6f7";
-          };
-        };
       };
       modules = [
         {
           type = "break";
-        }
-        {
-          type = "custom";
-          format = "{##cba6f7}┌──────────────────────────────────────────────────────┐";
         }
         {
           type = "cpu";
@@ -68,14 +49,6 @@
         {
           type = "uptime";
           key = "  UP";
-        }
-        {
-          type = "custom";
-          format = "{##cba6f7}└──────────────────────────────────────────────────────┘";
-        }
-        {
-          type = "custom";
-          format = "";
         }
       ];
     };

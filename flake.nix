@@ -14,11 +14,11 @@
     };
 
     umbriel = {
-      url = "github:noctalia-dev/umbriel";
+      url = "github:noctalia-dev/umbriel/cachix";
     };
 
     noctalia = {
-      url = "github:noctalia-dev/noctalia";
+      url = "github:noctalia-dev/noctalia/cachix";
     };
 
     sops-nix = {
