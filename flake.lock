@@ -22,6 +22,26 @@
         "type": "gitlab"
       }
     },
+    "fluxer": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792263626,
+        "narHash": "sha256-f2ZXG7Fzj8KjsOdLmzLx2XZsgR6fnSZ+Z7oBJ6otob8=",
+        "owner": "Hy4ri",
+        "repo": "fluxer-flake",
+        "rev": "48ef03b15c78d531925f0fdbe96ec100d060685c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Hy4ri",
+        "repo": "fluxer-flake",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -82,6 +102,7 @@
     "root": {
       "inputs": {
         "firefox-addons": "firefox-addons",
+        "fluxer": "fluxer",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
