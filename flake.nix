@@ -1,12 +1,28 @@
 {
   description = "Very awesome NixOS configuration";
-
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    firefox-addons.url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
-    textfox.url = "github:adriankarlen/textfox";
-    umbriel.url = "github:noctalia-dev/umbriel";
-    
+
+    firefox-addons = {
+      url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    textfox = {
+      url = "github:adriankarlen/textfox";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    umbriel = {
+      url = "github:noctalia-dev/umbriel";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -17,7 +33,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
-
   outputs = { nixpkgs, home-manager, ... }@inputs: {
     nixosConfigurations.jane = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
@@ -33,6 +48,7 @@
             sharedModules = [
               inputs.textfox.homeManagerModules.default
               inputs.umbriel.homeModules.default
+              inputs.noctalia.homeModules.default
             ];
           };
         }

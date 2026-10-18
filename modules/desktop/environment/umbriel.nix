@@ -9,7 +9,7 @@
       include.optional.files = [ "noctalia.toml" ];
     
       general = {
-        autostart = [ "quickshell" "wl-paste --type text --watch cliphist store" "wl-paste --type image --watch cliphist store" ];
+        autostart = [ "noctalia" ];
         xwayland = true;
         show_cheatsheet = false;
         focus_on_activate = false;
