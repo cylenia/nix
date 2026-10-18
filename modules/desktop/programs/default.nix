@@ -5,7 +5,7 @@
     ./helix.nix
     ./neomutt.nix
     ./fastfetch.nix
-    ./firefox.nix
+    ./librewolf.nix
     ./steam.nix
   ];
   
