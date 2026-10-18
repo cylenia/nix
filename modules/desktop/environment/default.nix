@@ -1,36 +1,14 @@
-{ pkgs, ... }:
-
-let
-  variant = "mocha";
-  accent = "mauve";
-  kvantumThemePackage = pkgs.catppuccin-kvantum.override {
-    inherit variant accent;
-  };
-in {
+{ pkgs, ... }: {
   imports = [
     ./clipboard.nix
     ./greetd.nix
     ./kitty.nix
-    ./niri.nix
+    ./umbriel.nix
     ./fuzzel.nix
     ./quickshell
   ];
 
   environment.systemPackages = [ pkgs.nerd-fonts.hack ];
-
-  hm.qt = {
-    enable = true;
-    platformTheme.name = "qtct";
-    style.name = "kvantum";
-  };
-
-  hm.xdg.configFile = {
-    "Kvantum/catppuccin-${variant}-${accent}".source = "${kvantumThemePackage}/share/Kvantum/catppuccin-${variant}-${accent}";
-    "Kvantum/kvantum.kvconfig".text = ''
-      [General]
-      theme=catppuccin-${variant}-${accent}
-    '';
-  };
 
   hm.home.pointerCursor = {
     gtk.enable = true;
@@ -41,15 +19,6 @@ in {
 
   hm.gtk = {
     enable = true;
-
-    theme = {
-      name = "Catppuccin-GTK-Dark";
-      package = (pkgs.magnetic-catppuccin-gtk.override {
-        accent = [ "mauve" ];
-        shade = "dark";
-        size = "compact";
-      });
-    };
 
     iconTheme = {
       package = pkgs.adwaita-icon-theme;

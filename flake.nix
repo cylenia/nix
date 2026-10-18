@@ -5,6 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     firefox-addons.url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
     textfox.url = "github:adriankarlen/textfox";
+    umbriel.url = "github:noctalia-dev/umbriel";
     
     sops-nix = {
       url = "github:Mic92/sops-nix";
@@ -17,18 +18,22 @@
     };
   };
 
-  outputs = { nixpkgs, home-manager, sops-nix, ... }@inputs: {
+  outputs = { nixpkgs, home-manager, ... }@inputs: {
     nixosConfigurations.jane = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       system = "x86_64-linux";
       modules = [
         ./hosts/jane.nix
-        sops-nix.nixosModules.sops
+        inputs.sops-nix.nixosModules.sops
+        inputs.umbriel.nixosModules.default
         home-manager.nixosModules.default {
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
-            sharedModules = [ inputs.textfox.homeManagerModules.default ];
+            sharedModules = [
+              inputs.textfox.homeManagerModules.default
+              inputs.umbriel.homeModules.default
+            ];
           };
         }
       ];
@@ -38,7 +43,7 @@
       system = "x86_64-linux";
       modules = [
         ./hosts/paul.nix
-        sops-nix.nixosModules.sops
+        inputs.sops-nix.nixosModules.sops
         home-manager.nixosModules.default {
           home-manager = {
             useGlobalPkgs = true;
