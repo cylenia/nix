@@ -1,4 +1,9 @@
-{ ... }: {
+{ pkgs, ... }: {
+  fonts.packages = with pkgs; [
+    inter
+    noto-fonts
+  ];
+
   hm.programs.noctalia = {
     enable = true;
     settings = {
