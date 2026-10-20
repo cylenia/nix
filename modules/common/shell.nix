@@ -16,16 +16,18 @@
         "$directory"
         "$nix_shell"
         "$character"
-        " "
       ];
       hostname = {
-        style = "bold red";
+        ssh_only = false;
+        ssh_symbol = "";
+        style = "bold purple";
       };
       directory = {
         style = "bold green";
         truncate_to_repo = false;
         truncation_length = 1337;
         read_only = " *RO*";
+        read_only_style = "bold red";
       };
       nix_shell = {
         format = "[via $symbol$state]($style) ";
@@ -33,7 +35,12 @@
         symbol = "nix-shell ";
       };
       character = {
-        style = "bold yellow";
+        success_symbol = "[$](bold white)";
+        error_symbol = "[$](bold white)";
+        vimcmd_symbol = "[$](bold white)";
+        vimcmd_replace_one_symbol = "[$](bold white)";
+        vimcmd_replace_symbol = "[$](bold white)";
+        vimcmd_visual_symbol = "[$](bold white)";
       };
     };
   };
