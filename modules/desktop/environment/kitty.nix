@@ -1,8 +1,8 @@
 { pkgs, ... }: {
   hm.programs.kitty = {
     enable = true;
-    themeFile = "Catppuccin-Mocha";
     shellIntegration.enableBashIntegration = true;
+    extraConfig = "include ./themes/noctalia.conf";
     font = {
       name = "Hack Nerd Font Mono";
       package = pkgs.nerd-fonts.hack;
