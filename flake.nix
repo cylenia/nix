@@ -8,11 +8,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    textfox = {
-      url = "github:adriankarlen/textfox";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     umbriel = {
       url = "github:noctalia-dev/umbriel/cachix";
     };
@@ -49,7 +44,6 @@
             useGlobalPkgs = true;
             useUserPackages = true;
             sharedModules = [
-              inputs.textfox.homeManagerModules.default
               inputs.umbriel.homeModules.default
               inputs.noctalia.homeModules.default
             ];

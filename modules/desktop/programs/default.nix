@@ -6,6 +6,7 @@
     ./neomutt.nix
     ./fastfetch.nix
     ./librewolf.nix
+    ./firefox.nix
     ./steam.nix
   ];
   
