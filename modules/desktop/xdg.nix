@@ -10,5 +10,6 @@
     publicShare = "/home/cylenia/.hiddenxdg/public";
     templates = "/home/cylenia/.hiddenxdg/templates";
     videos = "/home/cylenia/media/videos";
+    projects = "/home/cylenia/.hiddenxdg/projects";
   };
 }
