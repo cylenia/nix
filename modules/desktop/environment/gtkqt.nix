@@ -20,8 +20,30 @@
   };
 
   qt.platformTheme = "qt5ct";
+  hm.qt = {
+    enable = true;
+    
+    qt5ctSettings = {
+      Appearance = {
+        color_scheme_path = "/home/cylenia/.config/qt5ct/colors/noctalia.conf";
+        custom_palette = true;
+        standard_dialogs = "default";
+        style = "Fusion";
+      };
+    };
+
+    qt6ctSettings = {
+      Appearance = {
+        color_scheme_path = "/home/cylenia/.config/qt6ct/colors/noctalia.conf";
+        custom_palette = true;
+        standard_dialogs = "default";
+        style = "Fusion";
+      };
+    };
+  };
+
   hm.home.packages = with pkgs; [
-    qt5ct
-    qt6ct
+    libsForQt5.qt5ct
+    kdePackages.qt6ct
   ];
 }
