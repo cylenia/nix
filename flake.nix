@@ -43,6 +43,7 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
+            backupFileExtension = "bkp";
             sharedModules = [
               inputs.umbriel.homeModules.default
               inputs.noctalia.homeModules.default
@@ -61,6 +62,7 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
+            backupFileExtension = "bkp";
           };
         }
       ];

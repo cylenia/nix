@@ -7,7 +7,7 @@
       nixd                         # nix 
       kotlin-language-server       # kotlin
     ];
-    settings.theme = "catppuccin_mocha";
+    settings.theme = "noctalia";
     languages.language = [
       {
         name = "markdown";
