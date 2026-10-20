@@ -3,6 +3,7 @@
     ./git.nix
     ./ssh.nix
     ./helix.nix
+    ./kitty.nix
     ./neomutt.nix
     ./fastfetch.nix
     ./librewolf.nix

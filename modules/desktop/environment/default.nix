@@ -2,7 +2,6 @@
   imports = [
     ./clipboard.nix
     ./greetd.nix
-    ./kitty.nix
     ./umbriel.nix
     ./noctalia.nix
     ./gtkqt.nix
