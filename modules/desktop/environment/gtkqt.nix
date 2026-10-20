@@ -18,4 +18,10 @@
     gtk3.extraCss = "@import url(\"noctalia.css\");";
     gtk4.extraCss = "@import url(\"noctalia.css\");";
   };
+
+  qt.platformTheme = "qt5ct";
+  hm.home.packages = with pkgs; [
+    qt5ct
+    qt6ct
+  ];
 }
