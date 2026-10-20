@@ -18,6 +18,7 @@
         "$character"
       ];
       hostname = {
+        format = "[$ssh_symbol$hostname]($style) ";
         ssh_only = false;
         ssh_symbol = "";
         style = "bold purple";
@@ -35,12 +36,8 @@
         symbol = "nix-shell ";
       };
       character = {
-        success_symbol = "[$](bold white)";
-        error_symbol = "[$](bold white)";
-        vimcmd_symbol = "[$](bold white)";
-        vimcmd_replace_one_symbol = "[$](bold white)";
-        vimcmd_replace_symbol = "[$](bold white)";
-        vimcmd_visual_symbol = "[$](bold white)";
+        success_symbol = "[\\$](bold yellow)";
+        error_symbol = "[\\$](bold yellow)";
       };
     };
   };
