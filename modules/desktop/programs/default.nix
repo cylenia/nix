@@ -25,7 +25,6 @@
     sops
     libqalculate
     qbittorrent
-    tealdeer
     jq
   ];
 }
