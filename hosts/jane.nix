@@ -1,4 +1,4 @@
-{ lib, config, modulesPath, inputs, ... }: {
+{ lib, pkgs, config, modulesPath, inputs, ... }: {
   imports = [
     (lib.mkAliasOptionModule [ "hm" ] [ "home-manager" "users" "cylenia" ])
     (modulesPath + "/installer/scan/not-detected.nix")
@@ -13,6 +13,26 @@
   boot.kernelModules = [ "kvm-intel" ];
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      intel-media-driver
+      vpl-gpu-rt
+      intel-compute-runtime
+    ];
+  };
+  services.xserver.videoDrivers = [ "modesetting" "nvidia" ];
+  hardware.nvidia.open = true;
+  hardware.nvidia.prime = {
+    offload = {
+      enable = true;
+      enableOffloadCmd = true;
+    };
+    
+    intelBusId = "PCI:0@0:2:0";
+    nvidiaBusId = "PCI:1@0:0:0";
+  };
+  
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/b28c877d-d6e7-4662-b622-9c2a0b1c7da6";
     fsType = "btrfs";
