@@ -4,12 +4,12 @@
     enableDefaultConfig = false;
     settings = {
       dora = {
-        hostname = "203.57.114.227"; # for some cheeky motherfucker thats snooping, this is NOT my home IP, this is my edge node. it's public via DNS anyway :p
-        user = "root";
-        port = 2267;
+        HostName = "203.57.114.227"; # for some cheeky motherfucker thats snooping, this is NOT my home IP, this is my edge node. it's public via DNS anyway :p
+        User = "root";
+        Port = 2267;
       };
-      "*" = {
-        setEnv.TERM = "xterm-256color";
+      "Host *" = {
+        SetEnv.TERM = "xterm-256color";
       };
     };
   };
