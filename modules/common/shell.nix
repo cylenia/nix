@@ -4,10 +4,6 @@
   hm.programs.bash = {
     enable = true;
     enableCompletion = true;
-    shellAliases = {
-      nrs = "sudo nixos-rebuild switch --flake /home/cylenia/nixos";
-      nr = "sudo nixos-rebuild --flake /home/cylenia/nixos";
-    };
   };
 
   hm.programs.starship = {
@@ -16,21 +12,28 @@
     settings = {
       add_newline = false;
       format = lib.concatStrings [
+        "$hostname"
         "$directory"
         "$nix_shell"
-        "[>](bold #cba6f7)"
+        "$character"
         " "
       ];
+      hostname = {
+        style = "bold red";
+      };
       directory = {
-        style = "bold #cba6f7";
+        style = "bold green";
         truncate_to_repo = false;
         truncation_length = 1337;
         read_only = " *RO*";
       };
       nix_shell = {
         format = "[via $symbol$state]($style) ";
-        style = "bold #cba6f7";
+        style = "bold blue";
         symbol = "nix-shell ";
+      };
+      character = {
+        style = "bold yellow";
       };
     };
   };
