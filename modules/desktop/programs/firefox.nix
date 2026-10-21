@@ -151,6 +151,7 @@ in {
           "extensions.getAddons.showPane" = lock-false;
           "extensions.htmlaboutaddons.recommendations.enabled" = lock-false;
           "browser.aboutConfig.showWarning" = lock-false;
+          "layout.css.prefers-color-scheme.content-override" = { Value = 0; Status = "locked"; };
           "browser.contentblocking.category" = { Value = "strict"; Status = "locked"; };
           "browser.tabs.inTitlebar" = { Value = 0; Status = "locked"; };
           "browser.safebrowsing.downloads.remote.block_potentially_unwanted" = lock-false;
