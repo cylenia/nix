@@ -5,6 +5,7 @@
     ./umbriel.nix
     ./noctalia.nix
     ./gtkqt.nix
+    ./gnome-keyring.nix
   ];
 
   environment.systemPackages = [ pkgs.nerd-fonts.hack ];
