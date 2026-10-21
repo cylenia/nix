@@ -107,6 +107,7 @@
         "Mod+T" = "spawn:kitty";
         "Mod+S" = "spawn:noctalia msg screenshot-region";
         "Mod+D" = "spawn:noctalia msg panel-toggle launcher";
+        "Mod+V" = "spawn:noctalia msg panel-toggle clipboard";
 
         "Mod+Q" = "window-close";
         "Mod+Left" = "window-focus-left";
