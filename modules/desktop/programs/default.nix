@@ -6,7 +6,7 @@
     ./kitty.nix
     ./neomutt.nix
     ./fastfetch.nix
-    ./librewolf.nix
+    ./tealdeer.nix
     ./firefox.nix
     ./steam.nix
   ];

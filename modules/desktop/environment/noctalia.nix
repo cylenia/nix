@@ -1,7 +1,6 @@
 { pkgs, ... }: {
   fonts.packages = with pkgs; [
     inter
-    noto-fonts
   ];
 
   hm.programs.noctalia = {
@@ -73,7 +72,7 @@
         app_icon_colorize = true;
         avatar_path = "/home/cylenia/.avatar.jpg";
         clipboard_auto_paste = "off";
-        font_family = "DejaVu Sans";
+        font_family = "Inter";
         password_style = "random";
         polkit_agent = true;
         screen_time_enabled = true;
