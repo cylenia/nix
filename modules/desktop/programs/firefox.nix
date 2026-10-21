@@ -82,7 +82,7 @@ in {
         };
         Certificates = {
           Install = [
-            "/home/cylenia/.proxies.js"
+            "/home/cylenia/.caddy_root.crt"
           ];
         };
         ClearOnShutdown = {
@@ -155,7 +155,6 @@ in {
           "browser.safebrowsing.downloads.remote.block_potentially_unwanted" = lock-false;
           "browser.safebrowsing.downloads.remote.block_uncommon" = lock-false;
           "browser.safebrowsing.downloads.remote.enabled" = lock-false;
-          # "browser.uiCustomization.state" = { Value = "{\"placements\":{\"widget-overflow-fixed-list\":[],\"unified-extensions-area\":[\"_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action\",\"pywalfox_frewacom_org-browser-action\"],\"nav-bar\":[\"sidebar-button\",\"back-button\",\"forward-button\",\"stop-reload-button\",\"vertical-spacer\",\"urlbar-container\",\"downloads-button\",\"fxa-toolbar-menu-button\",\"reset-pbm-toolbar-button\",\"unified-extensions-button\",\"ublock0_raymondhill_net-browser-action\",\"smartwindow-group-tabs-button\",\"ai-window-toggle\"],\"toolbar-menubar\":[\"menubar-items\"],\"TabsToolbar\":[],\"vertical-tabs\":[\"tabbrowser-tabs\"],\"PersonalToolbar\":[\"personal-bookmarks\"]},\"seen\":[\"reset-pbm-toolbar-button\",\"developer-button\",\"screenshot-button\",\"ublock0_raymondhill_net-browser-action\",\"pywalfox_frewacom_org-browser-action\",\"_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action\"],\"dirtyAreaCache\":[\"nav-bar\",\"TabsToolbar\",\"vertical-tabs\",\"toolbar-menubar\",\"PersonalToolbar\",\"unified-extensions-area\"],\"currentVersion\":28,\"newElementCount\":6}"; Status = "locked"; };
           "geo.provider.use_gpsd" = lock-false;
           "geo.provider.use_geoclue" = lock-false;
           "network.connectivity-service.enabled" = lock-false;
