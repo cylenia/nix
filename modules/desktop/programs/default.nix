@@ -1,6 +1,7 @@
 { pkgs, ... }: {
   imports = [
     ./git.nix
+    ./gpg.nix
     ./ssh.nix
     ./helix.nix
     ./kitty.nix
