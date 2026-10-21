@@ -93,6 +93,7 @@ in {
           Exceptions = [
             "https://github.com"
             "https://youtube.com"
+            "https://inbox.purelymail.com"
             "https://jellyfin.home.arpa"
           ];
         };
@@ -172,6 +173,31 @@ in {
       id = 0;
       isDefault = true;
       name = "default";
+      bookmarks = {
+        force = true;
+        settings = [
+          {
+            name = "YouTube";
+            url = "https://www.youtube.com";
+          }
+          {
+            name = "Indeed";
+            url = "https://au.indeed.com";
+          }
+          {
+            name = "Inbox";
+            url = "https://inbox.purelymail.com";
+          }
+          {
+            name = "NixOS Wiki";
+            url = "https://wiki.nixos.org";
+          }
+          {
+            name = "Servarr Wiki";
+            url = "https://wiki.servarr.com";
+          }
+        ];
+      };
       extensions = {
         force = true;
         packages = with inputs.firefox-addons.packages.${pkgs.stdenv.hostPlatform.system}; [
