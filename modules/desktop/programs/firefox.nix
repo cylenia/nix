@@ -193,8 +193,13 @@ in {
 
   hm.home.file.proxies_pac = {
     text = ''
-      very good
-      pac file
+      function FindProxyForURL(url, host) {
+        if (shExpMatch(host, "*.i2p"))
+          return "SOCKS5 10.0.1.104:4447";
+        if (shExpMatch(host, "*.onion"))
+          return "SOCKS5 10.0.1.106:4448";
+        return "DIRECT";
+      }
     '';
     target = ".proxies.js";
   };
