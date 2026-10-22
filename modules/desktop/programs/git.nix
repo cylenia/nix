@@ -2,8 +2,7 @@
   hm.programs.git = {
     enable = true;
     signing = {
-      format = "ssh";
-      key = "~/.ssh/id_ed25519";
+      format = "openpgp";
       signByDefault = true;
     };
     settings = {
