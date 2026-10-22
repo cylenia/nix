@@ -1,7 +1,7 @@
 { pkgs, ... }: {
   imports = [
     ./clipboard.nix
-    ./greetd.nix
+    ./greeter.nix
     ./umbriel.nix
     ./noctalia.nix
     ./gtkqt.nix

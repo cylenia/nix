@@ -1,7 +1,6 @@
 { ... }: {
   imports = [
     ./boot.nix
-    ./gpg.nix
     ./localization.nix
     ./network.nix
     ./nix.nix
