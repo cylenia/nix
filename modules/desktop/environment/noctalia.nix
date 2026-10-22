@@ -73,6 +73,7 @@
         avatar_path = "/home/cylenia/.avatar.jpg";
         clipboard_auto_paste = "off";
         font_family = "Inter";
+        greeter_sync.auto_sync = true;
         password_style = "random";
         polkit_agent = true;
         screen_time_enabled = true;

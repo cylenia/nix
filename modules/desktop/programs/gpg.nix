@@ -1,4 +1,4 @@
-{ ... }: {
+{ pkgs, ... }: {
   hm.programs.gpg = {
     enable = true;
     mutableKeys = true;
@@ -22,7 +22,9 @@
 
   hm.services.gpg-agent = {
     enable = true;
-    enableSSHSupport = true;
+    pinentry.package = pkgs.pinentry-qt;
+    sshKeys = [ "F1BC2DCE8445ED90930EDB034C450CC04F470ED1" ];
+    enableSshSupport = true;
     enableScDaemon = false;
   };
 }
