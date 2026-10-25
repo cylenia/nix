@@ -9,6 +9,7 @@
     ./fastfetch.nix
     ./tealdeer.nix
     ./firefox.nix
+    ./libreoffice.nix
     ./direnv.nix
     ./steam.nix
   ];
