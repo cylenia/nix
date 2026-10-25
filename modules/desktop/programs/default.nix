@@ -22,6 +22,7 @@
     prismlauncher
     xdg-user-dirs
     p7zip-rar
+    unar
     vesktop
     fluxer-canary
     pulsemixer
