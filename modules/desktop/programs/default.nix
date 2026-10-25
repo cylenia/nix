@@ -21,7 +21,7 @@
     android-tools
     prismlauncher
     xdg-user-dirs
-    p7zip
+    p7zip-rar
     vesktop
     fluxer-canary
     pulsemixer
