@@ -92,9 +92,11 @@ in {
           FormData = true;
           Exceptions = [
             "https://github.com"
+            "https://codeberg.org"
             "https://youtube.com"
-            "https://inbox.purelymail.com"
             "https://jellyfin.home.arpa"
+            "https://git.cylenia.dev"
+            "https://music.cylenia.dev"
           ];
         };
         PrivateBrowsingModeAvailability = 1;
@@ -196,6 +198,10 @@ in {
           {
             name = "Servarr Wiki";
             url = "https://wiki.servarr.com";
+          }
+          {
+            name = "Navidrome";
+            url = "https://music.cylenia.dev";
           }
         ];
       };
