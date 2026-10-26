@@ -3,6 +3,7 @@
     ./clipboard.nix
     ./greeter.nix
     ./umbriel.nix
+    ./boot.nix
     ./noctalia.nix
     ./gtkqt.nix
     ./gnome-keyring.nix
