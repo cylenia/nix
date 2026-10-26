@@ -17,7 +17,6 @@
   environment.systemPackages = with pkgs; [
     xdg-user-dirs
     sops
-    jq
   ];
 
   hm.home.packages = with pkgs; [
@@ -34,5 +33,7 @@
     p7zip-rar
     unar
     file
+    xxd
+    jq
   ];
 }
