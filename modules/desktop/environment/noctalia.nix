@@ -168,6 +168,11 @@
     };
   };
 
+  hm.home.file.wallpapers = {
+    source = ../../../assets/wallpapers;
+    target = "media/wallpapers";
+  };
+
   hm.home.file.noctalia_avatar = {
     source = ../../../assets/avatar.jpg;
     target = ".avatar.jpg";
