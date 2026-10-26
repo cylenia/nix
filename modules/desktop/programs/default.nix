@@ -15,21 +15,24 @@
   ];
   
   environment.systemPackages = with pkgs; [
-    gamescope
-    file
-    netcat-openbsd
-    android-tools
-    prismlauncher
     xdg-user-dirs
-    p7zip-rar
-    unar
+    sops
+    jq
+  ];
+
+  hm.home.packages = with pkgs; [
+    feishin
+    qbittorrent
+    libqalculate
+    bluetui
     vesktop
     fluxer-canary
+    gamescope
+    netcat-openbsd
+    android-tools
     pulsemixer
-    bluetui
-    sops
-    libqalculate
-    qbittorrent
-    jq
+    p7zip-rar
+    unar
+    file
   ];
 }
