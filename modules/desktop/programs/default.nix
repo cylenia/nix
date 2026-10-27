@@ -20,11 +20,8 @@
   ];
 
   hm.home.packages = with pkgs; [
-    feishin
-    qbittorrent
     libqalculate
     bluetui
-    vesktop
     fluxer-canary
     gamescope
     netcat-openbsd
