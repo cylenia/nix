@@ -1,4 +1,5 @@
 { config, ... }: {
+  sops.secrets.soju_password.owner = "cylenia";
   hm.programs.senpai = {
     enable = true;
     config = {
