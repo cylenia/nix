@@ -1,9 +1,10 @@
-{ ... }: {
+{ config, ... }: {
   hm.programs.senpai = {
     enable = true;
     config = {
-      address = "libera.chat";
-      nickname = "cylenia";
+      address = "ircs+insecure://10.0.1.116";
+      nickname = "cyllie";
+      password-cmd = "cat ${config.sops.secrets.soju_password.path}";
     };
   };
 }
