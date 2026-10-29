@@ -2,7 +2,7 @@
   boot = {
     plymouth = {
       enable = true;
-      theme = "spinfinity";
+      theme = "bgrt";
     };
 
     consoleLogLevel = 3;
