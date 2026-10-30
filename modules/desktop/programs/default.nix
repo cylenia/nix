@@ -29,6 +29,7 @@
     android-tools
     pulsemixer
     p7zip-rar
+    tenacity
     unar
     file
     xxd
