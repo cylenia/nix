@@ -104,10 +104,10 @@
       };
 
       keybinds = {
-        "Mod+T" = "spawn:kitty";
-        "Mod+S" = "spawn:noctalia msg screenshot-region";
-        "Mod+D" = "spawn:noctalia msg panel-toggle launcher";
-        "Mod+V" = "spawn:noctalia msg panel-toggle clipboard";
+        "Mod+T" = "spawn kitty";
+        "Mod+S" = "spawn noctalia msg screenshot-region";
+        "Mod+D" = "spawn noctalia msg panel-toggle launcher";
+        "Mod+V" = "spawn noctalia msg panel-toggle clipboard";
 
         "Mod+Q" = "window-close";
         "Mod+Left" = "window-focus-left";
@@ -129,30 +129,30 @@
         "Mod+Comma" = "window-consume-left";
         "Mod+Period" = "window-consume-right";
 
-        "Mod+1" = "workspace-switch:1";
-        "Mod+2" = "workspace-switch:2";
-        "Mod+3" = "workspace-switch:3";
-        "Mod+4" = "workspace-switch:4";
-        "Mod+5" = "workspace-switch:5";
-        "Mod+6" = "workspace-switch:6";
-        "Mod+7" = "workspace-switch:7";
-        "Mod+8" = "workspace-switch:8";
-        "Mod+9" = "workspace-switch:9";
-        "Mod+Shift+1" = "window-move-to-workspace:1";
-        "Mod+Shift+2" = "window-move-to-workspace:2";
-        "Mod+Shift+3" = "window-move-to-workspace:3";
-        "Mod+Shift+4" = "window-move-to-workspace:4";
-        "Mod+Shift+5" = "window-move-to-workspace:5";
-        "Mod+Shift+6" = "window-move-to-workspace:6";
-        "Mod+Shift+7" = "window-move-to-workspace:7";
-        "Mod+Shift+8" = "window-move-to-workspace:8";
-        "Mod+Shift+9" = "window-move-to-workspace:9";
+        "Mod+1" = "workspace-switch 1";
+        "Mod+2" = "workspace-switch 2";
+        "Mod+3" = "workspace-switch 3";
+        "Mod+4" = "workspace-switch 4";
+        "Mod+5" = "workspace-switch 5";
+        "Mod+6" = "workspace-switch 6";
+        "Mod+7" = "workspace-switch 7";
+        "Mod+8" = "workspace-switch 8";
+        "Mod+9" = "workspace-switch 9";
+        "Mod+Shift+1" = "window-move-to-workspace 1";
+        "Mod+Shift+2" = "window-move-to-workspace 2";
+        "Mod+Shift+3" = "window-move-to-workspace 3";
+        "Mod+Shift+4" = "window-move-to-workspace 4";
+        "Mod+Shift+5" = "window-move-to-workspace 5";
+        "Mod+Shift+6" = "window-move-to-workspace 6";
+        "Mod+Shift+7" = "window-move-to-workspace 7";
+        "Mod+Shift+8" = "window-move-to-workspace 8";
+        "Mod+Shift+9" = "window-move-to-workspace 9";
 
         "Mod+Page_Up" = "workspace-previous";
         "Mod+Page_Down" = "workspace-next";
         "Mod+Shift+Page_Up" = "window-move-to-workspace-previous";
         "Mod+Shift+Page_Down" = "window-move-to-workspace-next";
-        "Mod+Ctrl+T" = "workspace-set-layout:toggle";
+        "Mod+Ctrl+T" = "workspace-set-layout toggle";
       };
 
       window_rule = [
