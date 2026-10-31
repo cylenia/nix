@@ -24,6 +24,7 @@
     libqalculate
     bluetui
     fluxer-canary
+    fjordlauncher
     gamescope
     netcat-openbsd
     android-tools
