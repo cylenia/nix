@@ -26,6 +26,7 @@
     bluetui
     fluxer-canary # Config is not nix
     fjordlauncher # Config is not nix
+    qbittorrent # Config is not nix
     gamescope
     netcat-openbsd
     android-tools
