@@ -21,7 +21,8 @@
   ];
 
   hm.home.packages = with pkgs; [
-    libqalculate # Probably no config necessary?
+    libqalculate # Probably no config necessary
+    tenacity # Probably no config necessary
     bluetui
     fluxer-canary # Config is not nix
     fjordlauncher # Config is not nix
