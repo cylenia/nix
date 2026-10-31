@@ -21,16 +21,17 @@
   ];
 
   hm.home.packages = with pkgs; [
-    libqalculate
+    libqalculate # Probably no config necessary?
     bluetui
-    fluxer-canary
-    fjordlauncher
+    fluxer-canary # Config is not nix
+    fjordlauncher # Config is not nix
     gamescope
     netcat-openbsd
     android-tools
     pulsemixer
-    p7zip-rar
-    tenacity
+    # Swap one of the following two out eventually!
+    nocturne # Config is not nix
+    gelly # Config is not nix
     unar
     file
     xxd
