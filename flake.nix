@@ -30,6 +30,28 @@
         }
       ];
     };
+
+    nixosConfigurations.rick = nixpkgs.lib.nixosSystem {
+      specialArgs = { inherit inputs; };
+      system = "x86_64-linux";
+      modules = [
+        ./hosts/rick.nix
+        inputs.sops-nix.nixosModules.sops
+        inputs.umbriel.nixosModules.default
+        home-manager.nixosModules.default {
+          home-manager = {
+            useGlobalPkgs = true;
+            useUserPackages = true;
+            backupFileExtension = "bkp";
+            sharedModules = [
+              inputs.umbriel.homeModules.default
+              inputs.noctalia.homeModules.default
+            ];
+          };
+        }
+      ];
+    };
+
     nixosConfigurations.paul = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       system = "x86_64-linux";

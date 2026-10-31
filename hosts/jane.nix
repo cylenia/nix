@@ -7,6 +7,7 @@
   ];
 
   networking.hostName = "jane";
+  nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.bluetooth.enable = true;
 
   boot.initrd.availableKernelModules = [ "xhci_pci" "thunderbolt" "nvme" "usb_storage" "sd_mod" ];
