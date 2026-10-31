@@ -61,7 +61,7 @@
   swapDevices = [{ device = "/dev/disk/by-uuid/aae3e9ff-5a6b-4499-a6b7-56a59e2645e5"; }];
 
   # don't change this!
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.05";
   hm.home.stateVersion = "26.05";
 }
 

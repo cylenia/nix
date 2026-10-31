@@ -53,11 +53,11 @@
       ];
     };
 
-    nixosConfigurations.paul = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.jack = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       system = "x86_64-linux";
       modules = [
-        ./hosts/paul.nix
+        ./hosts/jack.nix
         inputs.sops-nix.nixosModules.sops
         home-manager.nixosModules.default {
           home-manager = {

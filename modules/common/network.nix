@@ -1,6 +1,6 @@
 { ... }: {
   networking.networkmanager.enable = true;
-  networking.firewall.enable = false;
+  networking.firewall.enable = true;
   networking.nameservers = [
     "10.0.1.100"
     "1.1.1.1"

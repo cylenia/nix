@@ -1,4 +1,4 @@
-{ lib, pkgs, config, modulesPath, inputs, ... }: {
+{ lib, config, modulesPath, inputs, ... }: {
   imports = [
     (lib.mkAliasOptionModule [ "hm" ] [ "home-manager" "users" "cylenia" ])
     (modulesPath + "/installer/scan/not-detected.nix")
@@ -47,6 +47,6 @@
   swapDevices = [{ device = "/dev/disk/by-uuid/ec1f8292-83dc-4add-802e-70afa5998026"; }];
 
   # don't change this!
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.05";
   hm.home.stateVersion = "26.05";
 }
