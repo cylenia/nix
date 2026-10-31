@@ -12,7 +12,7 @@
   };
   outputs = { nixpkgs, home-manager, ... }@inputs: {
     nixosConfigurations.jane = nixpkgs.lib.nixosSystem {
-      specialArgs = { inherit inputs; };
+      specialArgs = { inherit inputs; isLaptop = true; };
       system = "x86_64-linux";
       modules = [
         ./hosts/jane.nix
@@ -33,7 +33,7 @@
     };
 
     nixosConfigurations.rick = nixpkgs.lib.nixosSystem {
-      specialArgs = { inherit inputs; };
+      specialArgs = { inherit inputs; isLaptop = false; };
       system = "x86_64-linux";
       modules = [
         ./hosts/rick.nix

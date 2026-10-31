@@ -1,4 +1,9 @@
-{ pkgs, ... }: {
+{ lib, pkgs, isLaptop, ... }:
+let
+  mainDisplay = if isLaptop
+    then "eDP-1"
+    else "HDMI-A-1";
+in {
   fonts.packages = with pkgs; [
     inter
   ];
@@ -8,11 +13,13 @@
     settings = {
       bar.default = {
         capsule = true;
-        end = [ "tray" "notifications" "clipboard" "network" "bluetooth" "volume" "brightness" "battery" "session" ];
         margin_ends = 0;
         radius_top_left = 0;
         radius_top_right = 0;
         start = [ "control-center" "bar" "launcher" "wallpaper" "workspaces" "media" ];
+        end = [ "tray" "notifications" "clipboard" "network" "bluetooth" "volume" "brightness" ]
+          ++ lib.optionals isLaptop [ "battery" ]
+          ++ [ "session" ];
       };
 
       desktop_widgets.enabled = false;
@@ -24,7 +31,7 @@
       lockscreen_widgets = {
         enabled = false;
         schema_version = 2;
-        widget_order = [ "lockscreen-login-box@eDP-1" ];
+        widget_order = [ "lockscreen-login-box@${mainDisplay}" ];
 
         grid = {
           cell_size = 16;
@@ -32,12 +39,12 @@
           visible = true;
         };
 
-        widget."lockscreen-login-box@eDP-1" = {
+        widget."lockscreen-login-box@${mainDisplay}" = {
           box_height = 196.0;
           box_width = 810.0;
           cx = 960.0;
           cy = 1018.0;
-          output = "eDP-1";
+          output = mainDisplay;
           placement_height = 1200.0;
           placement_width = 1920.0;
           rotation = 0.0;
@@ -160,7 +167,6 @@
         transition = [ "fade" ];
 
         default.path = "/home/cylenia/media/wallpapers/nixos.jpg";
-        last.path = "/home/cylenia/media/wallpapers/nixos.jpg";
       };
 
       widget.bar.type = "noctalia/umbriel-companion:bar";
