@@ -4,6 +4,7 @@ let
 in {
   services.openssh = {
     enable = true;
+    openFirewall = true;
     authorizedKeysInHomedir = false;
   };
 
