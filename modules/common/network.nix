@@ -1,5 +1,5 @@
-{ ... }: {
-  networking.networkmanager.enable = true;
+{ lib, ... }: {
+  networking.networkmanager.enable = lib.mkDefault true;
   networking.firewall.enable = true;
   networking.nameservers = [
     "10.0.1.100"

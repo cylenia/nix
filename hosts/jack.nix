@@ -7,7 +7,23 @@
     "${inputs.self}/modules/common"
   ];
 
-  networking.hostName = "jack";
+  networking = {
+    networkmanager.enable = false;
+    hostName = "jack";
+    useDHCP = false;
+
+    interfaces.ens18 = {
+      ipv4.addresses = [ {
+        address = "10.0.1.200";
+        prefixLength = 16;
+      } ];
+    };
+
+    defaultGateway = {
+      address = "10.0.0.1";
+      interface = "ens18";
+    };
+  };
 
   boot.initrd.availableKernelModules = [ "ata_piix" "uhci_hcd" "virtio_pci" "virtio_scsi" "sd_mod" "sr_mod" ];
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
