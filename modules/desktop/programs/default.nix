@@ -29,9 +29,6 @@
     netcat-openbsd
     android-tools
     pulsemixer
-    # Swap one of the following two out eventually!
-    nocturne # Config is not nix
-    gelly # Config is not nix
     unar
     file
     xxd
