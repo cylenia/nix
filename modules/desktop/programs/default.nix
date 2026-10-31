@@ -13,6 +13,7 @@
     ./libreoffice.nix
     ./direnv.nix
     ./steam.nix
+    ./lutris.nix
   ];
   
   environment.systemPackages = with pkgs; [
