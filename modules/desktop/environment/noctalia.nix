@@ -1,4 +1,4 @@
-{ lib, pkgs, isLaptop, ... }:
+{ lib, pkgs, inputs, isLaptop, ... }:
 let
   mainDisplay = if isLaptop
     then "eDP-1"
@@ -175,12 +175,12 @@ in {
   };
 
   hm.home.file.wallpapers = {
-    source = ../../../assets/wallpapers;
+    source = inputs.self + /assets/wallpapers;
     target = "media/wallpapers";
   };
 
   hm.home.file.noctalia_avatar = {
-    source = ../../../assets/avatar.jpg;
+    source = inputs.self + /assets/avatar.jpg;
     target = ".avatar.jpg";
   };
 }

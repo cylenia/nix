@@ -219,7 +219,7 @@ in {
   };
 
   hm.home.file.caddy_root_ca = {
-    source = ../../../assets/caddy_root.crt;
+    source = inputs.self + /assets/caddy_root.crt;
     target = ".caddy_root.crt";
   };
 
