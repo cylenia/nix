@@ -2,7 +2,7 @@
   imports = [
     ./openssh.nix
     ./navidrome.nix
-    ./firewall
+    ./firewall.nix
   ];
 
   environment.systemPackages = [ pkgs.git ];
