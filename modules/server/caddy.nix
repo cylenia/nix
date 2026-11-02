@@ -8,7 +8,7 @@
       }
 
       handle * {
-        redirect https://{host}{uri}
+        redir https://{host}{uri}
       }
     '';
     virtualHosts."https://ts.cylenia.dev".extraConfig = ''
