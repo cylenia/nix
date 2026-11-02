@@ -125,15 +125,22 @@ in {
               Name = "Brave";
               URLTemplate = "https://search.brave.com/search?q={searchTerms}";
               Method = "GET";
-              IconURL = "https://search.brave.com/favicon.ico";
+              IconURL = "https://cdn.search.brave.com/serp/v1/static/brand/485e776417f2e9ec174e1957e39079fcd5dd676e267c17de7d3377d2adfe6618-favicon.svg";
               Alias = "@brv";
             }
             {
-              Name = "Degoog";
-              URLTemplate = "https://search.cylenia.dev/search?q={searchTerms}";
+              Name = "Nix Options";
+              URLTemplate = "https://search.nixos.org/options?channel=unstable&query={searchTerms}";
               Method = "GET";
-              IconURL = "https://search.cylenia.dev/favicon.ico";
-              Alias = "@deg";
+              IconURL = "https://search.nixos.org/images/nixos-logomark-default-gradient-none.svg";
+              Alias = "@nxo";
+            }
+            {
+              Name = "Nix Packages";
+              URLTemplate = "https://search.nixos.org/packages?channel=unstable&query={searchTerms}";
+              Method = "GET";
+              IconURL = "https://search.nixos.org/images/nixos-logomark-default-gradient-none.svg";
+              Alias = "@nxp";
             }
           ];
         };
