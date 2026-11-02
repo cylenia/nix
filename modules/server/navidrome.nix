@@ -2,7 +2,7 @@
   boot.supportedFilesystems = [ "nfs" ];
   fileSystems."/mnt/music" = {
     device = "10.0.2.1:/volume1/music";
-    fsType = "nfs3";
+    fsType = "nfs";
   };
 
   services.navidrome = {
