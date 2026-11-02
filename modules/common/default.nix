@@ -1,6 +1,7 @@
 { ... }: {
   imports = [
     ./boot.nix
+    ./direnv.nix
     ./localization.nix
     ./network.nix
     ./nix.nix

@@ -11,7 +11,6 @@
     ./firefox.nix
     ./senpai.nix
     ./libreoffice.nix
-    ./direnv.nix
     ./steam.nix
     ./lutris.nix
   ];
