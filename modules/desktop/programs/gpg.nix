@@ -22,7 +22,7 @@
 
   hm.services.gpg-agent = {
     enable = true;
-    pinentry.package = pkgs.pinentry-qt;
+    pinentry.package = pkgs.pinentry-gnome3;
     sshKeys = [ "F1BC2DCE8445ED90930EDB034C450CC04F470ED1" ];
     enableSshSupport = true;
     enableScDaemon = false;
