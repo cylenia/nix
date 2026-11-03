@@ -65,7 +65,7 @@
     };
   };
 
-  hm.home.file.noctalia_avatar = {
+  hm.home.file.fastfetch_logo = {
     source = inputs.self + /assets/logo.txt;
     target = ".config/fastfetch/logo.txt";
   };
