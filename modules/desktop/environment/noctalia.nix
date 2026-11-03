@@ -76,7 +76,7 @@ in {
 
       shell = {
         app_icon_color = "on_surface";
-        app_icon_colorize = true;
+        colorize_icons = true;
         avatar_path = "/home/cylenia/.avatar.jpg";
         clipboard_auto_paste = "off";
         font_family = "Inter";
