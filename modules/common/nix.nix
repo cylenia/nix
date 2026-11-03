@@ -1,5 +1,9 @@
 { inputs, ... }: {
   nixpkgs.config.allowUnfree = true;
+  # TODO: fix this, it's cringe
+  nixpkgs.config.problems.handlers = {
+    "gtk+".broken = "warn";
+  };   
   nixpkgs.overlays = [
     inputs.fluxer.overlays.default
     inputs.fjordlauncher.overlays.default
