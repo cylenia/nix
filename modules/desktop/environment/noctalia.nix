@@ -11,6 +11,8 @@ in {
   hm.programs.noctalia = {
     enable = true;
     settings = {
+      audio.colorize_icons = true;
+
       bar.default = {
         capsule = true;
         margin_ends = 0;
@@ -23,9 +25,8 @@ in {
       };
 
       desktop_widgets.enabled = false;
-
+      dock.colorize_icons = true;
       location.address = "Melbourne, Australia";
-
       lockscreen.transition = [ "fade" ];
 
       lockscreen_widgets = {
@@ -71,6 +72,7 @@ in {
       };
 
       nightlight.enabled = true;
+      notification.colorize_icons = true;
 
       plugins.enabled = [ "noctalia/umbriel-companion" ];
 
@@ -83,6 +85,8 @@ in {
         greeter_sync.auto_sync = true;
         password_style = "random";
         polkit_agent = true;
+        polkit_colorize_icons = true;
+        screen_time_colorize_icons = true;
         screen_time_enabled = true;
         show_close_buttons = false;
         time_format = "{:%H:%M:%S}";
@@ -90,6 +94,7 @@ in {
         launcher = {
           auto_paste = "off";
           categories = false;
+          colorize_icons = true;
           default_view = "all";
           fetch_exchange_rates = false;
           layout = "simple";
@@ -147,6 +152,8 @@ in {
             }
           ];
         };
+
+        window_switcher.colorize_icons = true;
       };
 
       theme = {
