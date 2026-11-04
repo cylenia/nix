@@ -14,6 +14,7 @@
       format = lib.concatStrings [
         "$hostname"
         "$directory"
+        "$nix_shell"
         "$character"
       ];
       hostname = {
@@ -28,6 +29,11 @@
         truncation_length = 1337;
         read_only = " *RO*";
         read_only_style = "bold red";
+      };
+      nix_shell = {
+        format = "[$symbol]($style)";
+        style = "bold blue";
+        symbol = "!";
       };
       character = {
         success_symbol = "[\\$](bold yellow)";
