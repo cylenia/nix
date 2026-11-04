@@ -6,7 +6,17 @@
       marksman                     # markdown
       nixd                         # nix 
       kotlin-language-server       # kotlin
+      pyright                      # python
       gopls                        # go
+      typescript-language-server   # js/ts
+      rust-analyzer                # rust
+      clangd                       # c/cxx
+      zls                          # zig
+      lua-language-server          # lua
+      vscode-css-languageserver    # css
+      vscode-html-languageserver   # html
+      bash-language-server         # bash
+      vscode-json-languageserver   # json
     ];
     settings.theme = "noctalia";
     languages.language = [
