@@ -24,7 +24,8 @@
     libqalculate # Probably no config necessary
     tenacity # Probably no config necessary
     bluetui
-    fluxer-canary # Config is not nix
+    fluxer-canary # Config is not nix, unthemed
+    vesktop # Config is nox nix, unthemed
     fjordlauncher # Config is not nix
     qbittorrent # Config is not nix
     blockbench # Config is not nix, unthemed
