@@ -10,7 +10,7 @@
       gopls                        # go
       typescript-language-server   # js/ts
       rust-analyzer                # rust
-      jdtls                        # java
+      jdt-language-server          # java
       zls                          # zig
       lua-language-server          # lua
       vscode-css-languageserver    # css
