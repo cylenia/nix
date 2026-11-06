@@ -33,7 +33,7 @@
     netcat-openbsd
     android-tools
     pulsemixer
-    bsdtar
+    libarchive # bsdtar
     file
     xxd
     jq
