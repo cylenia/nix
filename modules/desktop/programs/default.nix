@@ -20,6 +20,7 @@
     sops
   ];
 
+  # TODO: Iron out all the below comments
   hm.home.packages = with pkgs; [
     libqalculate # Probably no config necessary
     tenacity # Probably no config necessary
@@ -35,6 +36,8 @@
     android-tools
     pulsemixer
     libarchive # bsdtar
+    dig # alias to BIND, for clarity
+    ipinfo
     file
     xxd
     jq
