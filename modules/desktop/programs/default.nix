@@ -17,6 +17,7 @@
   
   environment.systemPackages = with pkgs; [
     xdg-user-dirs
+    distrobox
     sops
   ];
 
@@ -42,4 +43,9 @@
     xxd
     jq
   ];
+
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true;
+  };
 }
