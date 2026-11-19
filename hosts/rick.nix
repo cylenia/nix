@@ -14,6 +14,11 @@
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 
+  programs.solaar = {
+    enable = true;
+    userService.enable = true;
+  };
+
   nixpkgs.config.rocmSupport = true;
   hardware.amdgpu.opencl.enable = true;
   hardware.graphics = {
