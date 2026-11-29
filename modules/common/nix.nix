@@ -5,7 +5,6 @@
     "gtk+".broken = "warn";
   };   
   nixpkgs.overlays = [
-    inputs.fluxer.overlays.default
     inputs.fjordlauncher.overlays.default
     inputs.onelauncher.overlays.default
   ];

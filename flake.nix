@@ -6,7 +6,6 @@
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     sops-nix.url = "github:Mic92/sops-nix";
-    fluxer.url = "github:Hy4ri/fluxer-flake";
     fjordlauncher.url = "github:unmojang/FjordLauncher";
     home-manager.url = "github:nix-community/home-manager";
     onelauncher.url = "github:Polyfrost/OneLauncher";
