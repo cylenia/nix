@@ -6,7 +6,6 @@
   };   
   nixpkgs.overlays = [
     inputs.fjordlauncher.overlays.default
-    inputs.onelauncher.overlays.default
   ];
 
   programs.nh = {

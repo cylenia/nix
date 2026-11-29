@@ -8,7 +8,6 @@
     sops-nix.url = "github:Mic92/sops-nix";
     fjordlauncher.url = "github:unmojang/FjordLauncher";
     home-manager.url = "github:nix-community/home-manager";
-    onelauncher.url = "github:Polyfrost/OneLauncher";
   };
   outputs = { nixpkgs, home-manager, ... }@inputs: {
     nixosConfigurations.jane = nixpkgs.lib.nixosSystem {

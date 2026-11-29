@@ -146,22 +146,6 @@
     },
     "nixpkgs_6": {
       "locked": {
-        "lastModified": 1794042290,
-        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_7": {
-      "locked": {
         "lastModified": 1792116957,
         "narHash": "sha256-EjZqHKObBfIOeHZnMRVV87HB3pPq/WBkmRJWyFxmZu8=",
         "owner": "NixOS",
@@ -176,7 +160,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_8": {
+    "nixpkgs_7": {
       "locked": {
         "lastModified": 1795234589,
         "narHash": "sha256-pAEASBc6wof0S58XcSEdZoQ2iFQDkCnZwH+wFLrkd1Q=",
@@ -208,24 +192,6 @@
         "type": "github"
       }
     },
-    "onelauncher": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_6"
-      },
-      "locked": {
-        "lastModified": 1795917137,
-        "narHash": "sha256-BNI9R9pEHJQ3Kp4K04YhaGN2J6fSVS17eNSPCtzhxkY=",
-        "owner": "Polyfrost",
-        "repo": "OneLauncher",
-        "rev": "d9ccd040c72baf9165a4f36bf01ba754b58147e8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Polyfrost",
-        "repo": "OneLauncher",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "firefox-addons": "firefox-addons",
@@ -233,14 +199,13 @@
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs_4",
         "noctalia": "noctalia",
-        "onelauncher": "onelauncher",
         "sops-nix": "sops-nix",
         "umbriel": "umbriel"
       }
     },
     "sops-nix": {
       "inputs": {
-        "nixpkgs": "nixpkgs_7"
+        "nixpkgs": "nixpkgs_6"
       },
       "locked": {
         "lastModified": 1795471345,
@@ -258,7 +223,7 @@
     },
     "umbriel": {
       "inputs": {
-        "nixpkgs": "nixpkgs_8",
+        "nixpkgs": "nixpkgs_7",
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
