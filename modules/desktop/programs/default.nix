@@ -32,6 +32,7 @@
     qbittorrent # Config is not nix
     blockbench # Config is not nix, unthemed
     obs-studio # Config is not nix, unthemed
+    godot # Config is not nix, unthemed
     gamescope
     netcat-openbsd
     android-tools
