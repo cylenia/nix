@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ lib, pkgs, isLaptop, ... }: {
   environment.systemPackages = [ pkgs.xwayland-satellite ];
   programs.umbriel.enable = true;
 
@@ -153,6 +153,9 @@
         "Mod+Shift+Page_Up" = "window-move-to-workspace-previous";
         "Mod+Shift+Page_Down" = "window-move-to-workspace-next";
         "Mod+Ctrl+T" = "workspace-set-layout toggle";
+      } // lib.optionalAttrs isLaptop {
+        "XF86MonBrightnessUp" = "spawn noctalia msg brightness-up";
+        "XF86MonBrightnessDown" = "spawn noctalia msg brightness-down";
       };
 
       window_rule = [
