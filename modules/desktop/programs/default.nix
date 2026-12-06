@@ -23,8 +23,8 @@
 
   # TODO: Iron out all the below comments
   hm.home.packages = with pkgs; [
-    libqalculate # Probably no config necessary
-    tenacity # Probably no config necessary
+    libqalculate
+    tenacity
     bluetui
     fluxer-canary-bin # Config is not nix, unthemed
     vesktop # Config is nox nix, unthemed
@@ -33,6 +33,8 @@
     blockbench # Config is not nix, unthemed
     obs-studio # Config is not nix, unthemed
     godot # Config is not nix, unthemed
+    intellij-idea # Config is not nix, unthemed
+    gimp # Config is not nix, unthemed
     gamescope
     netcat-openbsd
     android-tools
