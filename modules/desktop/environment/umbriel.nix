@@ -90,7 +90,6 @@
 
         mouse = {
           sensitivity = 0.0;
-          scroll_wheel_step = 60;
         };
 
         cursor = {
@@ -100,7 +99,7 @@
           hide_timeout_ms = 0;
         };
 
-        focus.follows_mouse = false;
+        focus.follows_mouse = "off";
       };
 
       keybinds = {
@@ -231,7 +230,6 @@
           enabled = true;
           curve = "easeout";
           dim = 0.5;
-          scale = 0.0;
         };
 
         border = {
