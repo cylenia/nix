@@ -9,7 +9,6 @@
     ./fastfetch.nix
     ./tealdeer.nix
     ./firefox.nix
-    ./senpai.nix
     ./libreoffice.nix
     ./steam.nix
     ./lutris.nix
