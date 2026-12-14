@@ -4,6 +4,5 @@
     8081 # navidrome
     443  # caddy
     80   # caddy
-    3478 # headscale stun
   ];
 }
