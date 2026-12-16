@@ -33,6 +33,7 @@
     netcat-openbsd
     android-tools
     libarchive # bsdtar
+    gimp
     dig # alias to BIND, for clarity
     ipinfo
     file
