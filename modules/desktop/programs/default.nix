@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ inputs, pkgs, ... }: {
   imports = [
     ./git.nix
     ./gpg.nix
@@ -34,6 +34,7 @@
     android-tools
     libarchive # bsdtar
     gimp
+    inputs.ferrosonic.packages.${pkgs.stdenv.hostPlatform.system}.default
     dig # alias to BIND, for clarity
     ipinfo
     file

@@ -7,6 +7,7 @@
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     sops-nix.url = "github:Mic92/sops-nix";
     fjordlauncher.url = "github:unmojang/FjordLauncher";
+    ferrosonic.url = "github:jaidaken/ferrosonic";
     home-manager.url = "github:nix-community/home-manager";
   };
   outputs = { nixpkgs, home-manager, ... }@inputs: {
