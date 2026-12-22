@@ -25,7 +25,6 @@
     libqalculate
     fluxer-canary-bin # Config is not nix, unthemed
     vesktop # Config is nox nix, unthemed
-    fjordlauncher # Config is not nix
     qbittorrent # Config is not nix
     blockbench # Config is not nix, unthemed
     obs-studio # Config is not nix, unthemed
@@ -42,7 +41,10 @@
     file
     xxd
     jq
-  ] ++ lib.optionals (!isLaptop) [ inputs.pengvin.packages.${pkgs.stdenv.hostPlatform.system}.pengvin ];
+  ] ++ lib.optionals (!isLaptop) [
+    inputs.pengvin.packages.${pkgs.stdenv.hostPlatform.system}.pengvin # Config is not nix
+    fjordlauncher # Config is not nix
+  ];
 
   virtualisation.podman = {
     enable = true;
