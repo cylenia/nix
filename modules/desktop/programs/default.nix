@@ -35,6 +35,7 @@
     libarchive # bsdtar
     gimp
     inputs.ferrosonic.packages.${pkgs.stdenv.hostPlatform.system}.default
+    radicle-node
     cava
     mpv
     dig # alias to BIND, for clarity
