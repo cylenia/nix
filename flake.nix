@@ -7,7 +7,7 @@
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     sops-nix.url = "github:Mic92/sops-nix";
     fjordlauncher.url = "github:unmojang/FjordLauncher";
-    pengvin.url = "git+https://oak.radicle.garden/z2K8fticzSEZb5PF9YDFk2GHY3V3b.git";
+    pengvin.url = "git+https://oak.radicle.garden/z2K8fticzSEZb5PF9YDFk2GHY3V3b?ref=refs/namespaces/z6MkkqggdCL9gzKmDcrEYVjT4NW5TbB8E6jmkrnW34sj9oih/refs/heads/unstable";
     ferrosonic.url = "github:jaidaken/ferrosonic";
     home-manager.url = "github:nix-community/home-manager";
   };
